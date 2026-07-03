@@ -1,4 +1,4 @@
-﻿const toggle = document.querySelector('.menu-toggle');
+const toggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#main-nav');
 
 toggle.addEventListener('click', () => {
@@ -30,6 +30,6 @@ document.querySelectorAll('[data-service]').forEach(button => button.addEventLis
 
 document.querySelector('#quote').addEventListener('submit', event => {
   event.preventDefault();
-  event.currentTarget.querySelector('.form-status').textContent = 'Thank you â€” your request is ready to send!';
+  event.currentTarget.querySelector('.form-status').textContent = 'Thank you - your request is ready to send!';
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
